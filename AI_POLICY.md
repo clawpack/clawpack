@@ -1,6 +1,6 @@
 # Clawpack AI-Assisted Contribution Policy
 
-> **TL;DR:** We are responsible for any contributions and interactions, especially those that touch core numerical code.
+> **Summary:** We are responsible for any contributions and interactions, especially those that touch core numerical code.
 > - AI-assisted contributions are welcome, and you are fully responsible for their content.
 > - You are responsible for the numerical decisions and verification that they are correct.
 > - You disclose AI help with `git commit -s` plus an `Assisted-by:` trailer, and your issues and PRs open with your own summary, followed by AI content clearly marked.
